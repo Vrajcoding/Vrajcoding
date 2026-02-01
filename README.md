@@ -100,7 +100,7 @@ I'm a **B.Sc. IT student** (CGPA: 8.25) passionate about building full-stack app
 
 ## 💻 Competitive Programming
 
-- 🎯 **LeetCode:** 75+ problems solved ([Profile](https://leetcode.com/u/vrajcoding/))
+- 🎯 **LeetCode:** 100+ problems solved ([Profile](https://leetcode.com/u/vrajcoding/))
 - 📈 **Focus Areas:** Arrays, Strings, Trees, Dynamic Programming
 
 ---
