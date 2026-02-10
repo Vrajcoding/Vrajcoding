@@ -60,7 +60,7 @@ I'm a **B.Sc. IT student** (CGPA: 8.25) passionate about building full-stack app
 ### 🏨 [Nester - Full-Stack Booking Platform](link-to-repo)
 > **Production-ready booking platform with 500+ concurrent users**
 
-**Tech:** MongoDB | Express.js | Node.js | EJS | Mapbox API  
+**Tech:** MongoDB | Express.js | Node.js | React | Mapbox API  
 **Features:** JWT Auth, Real-time Maps, Property Listings, User Reviews  
 **Impact:** 99.5% uptime, 20+ RESTful endpoints, 25% engagement increase
 
